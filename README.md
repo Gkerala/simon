@@ -4,6 +4,11 @@
 
 **플레이:** https://gkerala.github.io/simon/
 
+## 한눈에 보는 흐름
+테두리 색이 그 단계를 맡는 쪽입니다(금색 = 코드, 금색 채움 = 사람. 외부 서비스가 없어 청록은 쓰지 않았습니다). 빨간 선은 실패하거나 되돌아가는 길입니다.
+
+<p align="center"><img src="docs/flowchart.svg" alt="START → 무작위 순서 → 시연 → 제한시간 → 따라 누르기 → STAGE CLEAR → 다음 스테이지, 틀리면 FAILED → RETRY" width="620"></p>
+
 ## 실행 방법
 
 - 위 링크로 바로 플레이하거나,

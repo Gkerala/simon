@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 944" width="720" height="944" role="img" aria-label="START를 누르면 무작위 순서를 만들어 시연하고, 제한시간 안에 같은 순서로 누르면 STAGE CLEAR 뒤 다음 스테이지로, 틀리거나 시간이 다 되면 FAILED에서 RETRY하는 흐름">
+<defs>
+  <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c8aa6e"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0ac8b9"/></marker>
+  <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e84057"/></marker>
+  <linearGradient id="gh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0e6d2"/><stop offset="1" stop-color="#c8aa6e"/></linearGradient>
+  <linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f2236"/><stop offset="1" stop-color="#0a1428"/></linearGradient>
+</defs>
+<rect width="720" height="944" rx="10" fill="#0a1428"/>
+<rect x="1" y="1" width="718" height="942" rx="10" fill="none" stroke="#463714" stroke-width="2"/>
+
+<g font-family="Noto Sans KR, Malgun Gothic, sans-serif" text-anchor="middle">
+
+<!-- 줄기 화살표 -->
+<g stroke="#c8aa6e" stroke-width="2" fill="none" marker-end="url(#ag)">
+  <path d="M330 68V96"/>
+  <path d="M330 154V182"/>
+  <path d="M330 240V268"/>
+  <path d="M330 326V354"/>
+  <path d="M330 412V440"/>
+  <path d="M330 498V526"/>
+  <path d="M330 620V648"/>
+  <path d="M330 742V770"/>
+  <path d="M330 828V856"/>
+</g>
+
+<!-- 시작 -->
+<rect x="180" y="20" width="300" height="48" rx="24" fill="url(#gb)" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="50" fill="#f0e6d2" font-size="16" font-weight="700">시작 화면 (READY)</text>
+
+<!-- START (사람) -->
+<rect x="180" y="98" width="300" height="56" rx="8" fill="url(#gh)" stroke="#f0e6d2" stroke-width="2"/>
+<text x="330" y="122" fill="#010a13" font-size="15" font-weight="700">START 누르기</text>
+<text x="330" y="142" fill="#3a2f14" font-size="12">Stage 1 · Score 0 · 소리 켜기</text>
+
+<!-- 순서 만들기 -->
+<rect x="180" y="184" width="300" height="56" rx="6" fill="url(#gb)" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="208" fill="#f0e6d2" font-size="15" font-weight="700">무작위 순서 만들기</text>
+<text x="330" y="228" fill="#a09b8c" font-size="12">Stage N이면 별 N개 · 같은 별 연속 가능</text>
+
+<!-- 시연 -->
+<rect x="180" y="270" width="300" height="56" rx="6" fill="url(#gb)" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="294" fill="#f0e6d2" font-size="15" font-weight="700">컴퓨터 시연</text>
+<text x="330" y="314" fill="#a09b8c" font-size="12">별이 빛나며 음이 남 · 이때 클릭 무시</text>
+
+<!-- 제한시간 -->
+<rect x="180" y="356" width="300" height="56" rx="6" fill="url(#gb)" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="380" fill="#f0e6d2" font-size="15" font-weight="700">제한시간 시작</text>
+<text x="330" y="400" fill="#a09b8c" font-size="12">5 + 별 개수 × 2 초</text>
+
+<!-- 입력 (사람) -->
+<rect x="180" y="442" width="300" height="56" rx="8" fill="url(#gh)" stroke="#f0e6d2" stroke-width="2"/>
+<text x="330" y="466" fill="#010a13" font-size="15" font-weight="700">별을 같은 순서로 누르기</text>
+<text x="330" y="486" fill="#3a2f14" font-size="12">누를 때마다 바로 판정</text>
+
+<!-- 맞았나 -->
+<path d="M330 528L480 574L330 620L180 574Z" fill="#0a1428" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="570" fill="#f0e6d2" font-size="14" font-weight="700">맞는 별을</text>
+<text x="330" y="589" fill="#f0e6d2" font-size="14" font-weight="700">시간 안에 눌렀나?</text>
+<path d="M180 574H128" stroke="#e84057" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<text x="154" y="566" fill="#e84057" font-size="11">아니오</text>
+<text x="344" y="640" fill="#a09b8c" font-size="12" text-anchor="start">예</text>
+<rect x="14" y="550" width="112" height="48" rx="6" fill="#2a0d14" stroke="#e84057" stroke-width="2"/>
+<text x="70" y="572" fill="#f0e6d2" font-size="13" font-weight="700">FAILED</text>
+<text x="70" y="589" fill="#e84057" font-size="11">틀림 · 시간 초과</text>
+<path d="M70 550V212H176" stroke="#e84057" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<text x="80" y="360" fill="#e84057" font-size="13" font-weight="700" text-anchor="start">RETRY</text>
+<text x="80" y="378" fill="#e84057" font-size="11" text-anchor="start">새 순서로</text>
+<text x="80" y="394" fill="#e84057" font-size="11" text-anchor="start">점수 유지</text>
+<text x="70" y="618" fill="#a09b8c" font-size="11">메인화면을 누르면</text>
+<text x="70" y="634" fill="#a09b8c" font-size="11">Stage·점수 초기화</text>
+
+<!-- 모두 맞혔나 -->
+<path d="M330 650L470 696L330 742L190 696Z" fill="#0a1428" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="701" fill="#f0e6d2" font-size="14" font-weight="700">모두 맞혔나?</text>
+<path d="M470 696H600V470H484" stroke="#c8aa6e" stroke-width="2" fill="none" marker-end="url(#ag)"/>
+<text x="606" y="586" fill="#a09b8c" font-size="12" text-anchor="start">아니오</text>
+<text x="606" y="602" fill="#a09b8c" font-size="12" text-anchor="start">다음 별 입력</text>
+<text x="344" y="762" fill="#a09b8c" font-size="12" text-anchor="start">예</text>
+
+<!-- CLEAR -->
+<rect x="180" y="772" width="300" height="56" rx="6" fill="url(#gb)" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="796" fill="#f0e6d2" font-size="15" font-weight="700">STAGE CLEAR</text>
+<text x="330" y="816" fill="#a09b8c" font-size="12">점수 += 1 + 남은 시간(소수점 버림)</text>
+
+<!-- 다음 스테이지 -->
+<rect x="180" y="858" width="300" height="56" rx="6" fill="url(#gb)" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="882" fill="#f0e6d2" font-size="15" font-weight="700">다음 스테이지</text>
+<text x="330" y="902" fill="#a09b8c" font-size="12">1.5초 뒤 Stage + 1 · 끝 없음</text>
+<path d="M480 886H690V212H484" stroke="#c8aa6e" stroke-width="2" fill="none" marker-end="url(#ag)"/>
+<text x="682" y="300" fill="#a09b8c" font-size="12" text-anchor="end">Stage + 1</text>
+<text x="682" y="316" fill="#a09b8c" font-size="12" text-anchor="end">새 순서로</text>
+</g>
+</svg>
